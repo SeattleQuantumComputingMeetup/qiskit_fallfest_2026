@@ -38,7 +38,7 @@ Organizers: Natalie Hawkins - Lead, Kathleen G - UW Liaison, Arry Y - Event Advi
 | Dec 3 | 4pm-6pm | Industry Presentations related to Quantum Computing Research, Programming, Jobs, and Qiskit, [RSVP here](https://www.meetup.com/seattle-quantum-computing-meetup/events/317051740)  | in-person, RSVP on meetup to see the location |
 | Up to Early Dec | -- | Participation and Winner Certificates Will Be Awarded | delivered online | 
 | later | TBD  | Participant Qiskit Project Presentations | TBD |
-| Dec 8 | 6:30 am  | Closing Ceremony, by Serena Godwin, Qiskit Fall Fest Lead at IBM Quantum | On24 | 
+| Dec 8 | 6:30 am  | Closing Ceremony, by Serena Godwin, Qiskit Fall Fest Lead at IBM Quantum [Link Here](https://www.ibm.com/downloads/documents/us-en/17f53aee7ac4ad68) | On24 | 
 
 *All times are Pacific time zone* 
 
